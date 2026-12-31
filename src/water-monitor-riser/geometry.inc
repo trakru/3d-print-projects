@@ -37,7 +37,7 @@ module slot(){
         translate([-wire/2,-12,0]) cube([wire,24,h]);
     }
 }
-module lid(){
+module lid(skin=skin){
     difference(){
         union(){
             difference(){

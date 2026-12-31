@@ -7,7 +7,7 @@ enclosure only. The removable tray leaves room for your own electronics mount.
 
 ## Print files
 
-Download [the lid](stl/riser-lid.stl) and [the bottom tray](stl/riser-cover.stl).
+Choose the [2 mm lid](stl/riser-lid.stl) for stiffness or the [1.2 mm lid](stl/riser-lid-thin.stl) for the original wall thickness. Both use the same [bottom tray](stl/riser-cover.stl).
 Import separately into Bambu Studio at 100% in millimetres. Print one of each
 with the large flat face down, as exported. Start with PETG, a 0.4 mm nozzle,
 0.2 mm layers, four wall loops, five top and bottom layers and 20% infill.
@@ -17,7 +17,7 @@ Preview the horizontal holes before printing. Try without supports first.
 |---|---|
 | Assembled exterior excluding screws | 180 × 140 × 55 mm |
 | Tray | 174.4 × 134.4 × 24 mm |
-| Top and slopes | 2 mm |
+| Top and slopes | 2 mm or 1.2 mm |
 | Skirt and tray walls | 2.4 mm |
 | Floor | 3 mm, recessed 0.5 mm |
 | Clearance | 0.4 mm per side |
@@ -44,9 +44,10 @@ walls from 1.2 to 2 mm to reduce flex while keeping the V9 tray and screw
 locations. The thicker shell still needs a physical print test.
 
 Adjust [geometry.inc](geometry.inc) and export each SCAD separately.
-Regenerate both downloadable files after geometry changes.
+Regenerate all three downloadable files after geometry changes.
 
 ```sh
 openscad --export-format binstl -o stl/riser-lid.stl riser-lid.scad
+openscad --export-format binstl -o stl/riser-lid-thin.stl riser-lid-thin.scad
 openscad --export-format binstl -o stl/riser-cover.stl riser-cover.scad
 ```
