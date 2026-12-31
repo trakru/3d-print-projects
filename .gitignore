@@ -6,3 +6,4 @@ dist/
 *.bak
 *.swp
 .DS_Store
+!src/water-monitor-riser/stl/*.stl

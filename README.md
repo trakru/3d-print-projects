@@ -12,6 +12,8 @@ automatically on push via GitHub Actions.
 | [outdoor-lighting](src/outdoor-lighting/PROJECT.md) | <img src="src/outdoor-lighting/govee-enclosure.png" width="120"> | Active | Govee outdoor light enclosure |
 | [outdoor-planter](src/outdoor-planter/PROJECT.md) | <img src="src/outdoor-planter/4x4-post-cap.png" width="120"> | Test print | Stepped-pyramid cap for 4x4 wooden planter posts |
 | [patio-venting-project](src/patio-venting-project/PROJECT.md) | <img src="src/patio-venting-project/connector.png" width="120"> | Design complete | Portable AC vent connector through exterior patio wall |
+| [water-monitor-riser](src/water-monitor-riser/PROJECT.md) | | Test print | Raspberry Pi enclosure for a piezo water usage monitor |
+| [desk-riser-shelf](src/desk-riser-shelf/PROJECT.md) | | Design | Cleat brackets + board + dovetail accessory rail for a walnut monitor riser |
 
 ## Building
 
